@@ -1,0 +1,6 @@
+{
+  "name": "Vice City: Coming of Age",
+  "description": "An interactive GTA VI-inspired visual novel game teaching Vietnam's legal coming-of-age milestones through Jason Duval and Lucia Caminos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,11 +1,21 @@
-<div align="center">
+# COA - Rice City
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A mobile-first comic visual novel warming up students on coming-of-age legal milestones in Vietnam.
 
-  <h1>Built with AI Studio</h2>
+## Publish Live on GitHub Pages (No Terminal Commands Needed)
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+After pushing this project from Google AI Studio to your GitHub repository:
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+1. Open your repository on **github.com**.
+2. Click **Settings** -> **Pages** (in the left sidebar).
+3. Under **Build and deployment -> Source**, select **GitHub Actions**.
+4. Wait ~1 minute for the included `.github/workflows/deploy.yml` workflow to finish, then open the live URL shown on the Pages screen on your phone.
 
-</div>
+## Replacing Sound Effects (via GitHub Web UI)
+
+1. On GitHub, open the `public/sound-effects/` folder.
+2. Click **Add file -> Upload files** and upload your own `.wav` files using the exact filenames:
+   - `background-music.wav`
+   - `wasted.wav`
+   - `respect.wav`
+3. Commit the changes—GitHub Pages will rebuild automatically.
